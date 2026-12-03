@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>ADC 采样图标 · 预览</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 40px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #fafbfc;
+    color: #1b1f24;
+  }
+  header { max-width: 1080px; margin: 0 auto 32px; }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 8px; letter-spacing: .2px; }
+  .sub { font-size: 13px; line-height: 1.7; color: #6b7280; margin: 0; }
+
+  .env {
+    max-width: 1080px;
+    margin: 0 auto 24px;
+    padding: 28px 32px 32px;
+    border-radius: 14px;
+    border: 1px solid #e6e8ec;
+  }
+  .env.light { background: #ffffff; }
+  .env.dark  { background: #1e1e1e; border-color: #333; }
+
+  .env h2 {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 0 0 24px;
+    color: #9aa3af;
+  }
+
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 36px;
+  }
+  .row:last-child { margin-bottom: 0; }
+
+  .item { min-width: 300px; }
+  .item > .label {
+    font-size: 12px;
+    margin-bottom: 14px;
+    color: #6b7280;
+  }
+  .env.dark .item > .label { color: #9aa3af; }
+
+  .sizes { display: flex; align-items: flex-end; gap: 30px; }
+  figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  figcaption { font-size: 11px; color: #9aa3af; font-variant-numeric: tabular-nums; }
+  img { display: block; }
+
+  .note {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 18px 22px;
+    border-left: 3px solid #d8202f;
+    background: #fff6f7;
+    border-radius: 0 8px 8px 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #5b616b;
+  }
+  .note b { color: #1b1f24; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ADC 采样图标 · 配色与尺寸预览</h1>
+  <p class="sub">同一几何结构，三种配色。重点观察 16 / 32 px 下采样点与阶跃是否仍可分辨。</p>
+</header>
+
+<section class="env light">
+  <h2>浅色界面</h2>
+
+  <div class="row">
+    <div class="item">
+      <div class="label">浅灰底 · 近黑线 · 红采样点</div>
+      <div class="sizes">
+        <figure><img src="svg/adc_icon_light.svg" width="256" height="256" alt="浅灰底 256px"><figcaption>256</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="128" height="128" alt="浅灰底 128px"><figcaption>128</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="64" height="64" alt="浅灰底 64px"><figcaption>64</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="48" height="48" alt="浅灰底 48px"><figcaption>48</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="32" height="32" alt="浅灰底 32px"><figcaption>32</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="16" height="16" alt="浅灰底 16px"><figcaption>16</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="item">
+      <div class="label">纯白底 · 黑色线 · 细边框</div>
+      <div class="sizes">
+        <figure><img src="svg/adc_icon_mono.svg" width="256" height="256" alt="纯白底 256px"><figcaption>256</figcaption></figure>
+        <figure><img src="svg/adc_icon_mono.svg" width="128" height="128" alt="纯白底 128px"><figcaption>128</figcaption></figure>
+        <figure><img src="svg/adc_icon_mono.svg" width="64" height="64" alt="纯白底 64px"><figcaption>64</figcaption></figure>
+        <figure><img src="svg/adc_icon_mono.svg" width="48" height="48" alt="纯白底 48px"><figcaption>48</figcaption></figure>
+        <figure><img src="svg/adc_icon_mono.svg" width="32" height="32" alt="纯白底 32px"><figcaption>32</figcaption></figure>
+        <figure><img src="svg/adc_icon_mono.svg" width="16" height="16" alt="纯白底 16px"><figcaption>16</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="env dark">
+  <h2>深色界面</h2>
+
+  <div class="row">
+    <div class="item">
+      <div class="label">深灰底 · 反白线 · 红采样点</div>
+      <div class="sizes">
+        <figure><img src="svg/adc_icon_dark.svg" width="256" height="256" alt="深灰底 256px"><figcaption>256</figcaption></figure>
+        <figure><img src="svg/adc_icon_dark.svg" width="128" height="128" alt="深灰底 128px"><figcaption>128</figcaption></figure>
+        <figure><img src="svg/adc_icon_dark.svg" width="64" height="64" alt="深灰底 64px"><figcaption>64</figcaption></figure>
+        <figure><img src="svg/adc_icon_dark.svg" width="48" height="48" alt="深灰底 48px"><figcaption>48</figcaption></figure>
+        <figure><img src="svg/adc_icon_dark.svg" width="32" height="32" alt="深灰底 32px"><figcaption>32</figcaption></figure>
+        <figure><img src="svg/adc_icon_dark.svg" width="16" height="16" alt="深灰底 16px"><figcaption>16</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="item">
+      <div class="label">浅灰底 版本在深色界面中的表现</div>
+      <div class="sizes">
+        <figure><img src="svg/adc_icon_light.svg" width="128" height="128" alt="浅灰底于深色界面 128px"><figcaption>128</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="64" height="64" alt="浅灰底于深色界面 64px"><figcaption>64</figcaption></figure>
+        <figure><img src="svg/adc_icon_light.svg" width="32" height="32" alt="浅灰底于深色界面 32px"><figcaption>32</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="note">
+  <b>判断要点：</b>16 px 下三根虚线引导已不可见，只剩曲线、采样点、阶跃三个信息层；32 px 时阶跃仍可辨认，可作为最小可用尺寸。
+  若需 16 / 24 px 的正式版本，应另做小尺寸简版（去掉引导线、采样点减到 2 个、线宽加粗）。
+</div>
+
+</body>
+</html>
