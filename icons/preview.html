@@ -147,7 +147,7 @@
 
   <header>
     <h1>ADC 采样图标 · 预览</h1>
-    <p class="sub">同一几何结构，三种配色。采样点固定位于 x = 340 / 512 / 684，阶跃转折与采样时刻严格同轴。</p>
+    <p class="sub">左半为连续模拟信号，右半为采样保持后的二进制阶跃，两者在中心采样点汇合；三个红点标记采样时刻。</p>
   </header>
 
   <section>
@@ -239,31 +239,29 @@
 
   <section>
     <div class="section-head">
-      <h2>左右结构</h2>
-      <span class="hint">左模拟 · 右阶跃</span>
+      <h2>备选 · 上下结构</h2>
+      <span class="hint">保留作对照</span>
     </div>
     <div class="env light">
       <p class="env-label">浅灰底 · 近黑线 · 红采样点</p>
       <div class="ladder">
-        <figure><img src="svg/adc_icon_split_light.svg" width="200" height="200" alt="左右结构 200px"><figcaption>200</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_light.svg" width="128" height="128" alt="左右结构 128px"><figcaption>128</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_light.svg" width="96" height="96" alt="左右结构 96px"><figcaption>96</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_light.svg" width="64" height="64" alt="左右结构 64px"><figcaption>64</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_light.svg" width="48" height="48" alt="左右结构 48px"><figcaption>48</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_light.svg" width="32" height="32" alt="左右结构 32px"><figcaption>32</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_light.svg" width="16" height="16" alt="左右结构 16px"><figcaption>16</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_light.svg" width="128" height="128" alt="上下结构 128px"><figcaption>128</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_light.svg" width="96" height="96" alt="上下结构 96px"><figcaption>96</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_light.svg" width="64" height="64" alt="上下结构 64px"><figcaption>64</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_light.svg" width="48" height="48" alt="上下结构 48px"><figcaption>48</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_light.svg" width="32" height="32" alt="上下结构 32px"><figcaption>32</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_light.svg" width="16" height="16" alt="上下结构 16px"><figcaption>16</figcaption></figure>
       </div>
     </div>
     <div class="env dark">
       <p class="env-label">深灰底 · 反白线 · 红采样点</p>
       <div class="ladder">
-        <figure><img src="svg/adc_icon_split_dark.svg" width="200" height="200" alt="左右结构深色 200px"><figcaption>200</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_dark.svg" width="128" height="128" alt="左右结构深色 128px"><figcaption>128</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_dark.svg" width="96" height="96" alt="左右结构深色 96px"><figcaption>96</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_dark.svg" width="64" height="64" alt="左右结构深色 64px"><figcaption>64</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_dark.svg" width="48" height="48" alt="左右结构深色 48px"><figcaption>48</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_dark.svg" width="32" height="32" alt="左右结构深色 32px"><figcaption>32</figcaption></figure>
-        <figure><img src="svg/adc_icon_split_dark.svg" width="16" height="16" alt="左右结构深色 16px"><figcaption>16</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_dark.svg" width="128" height="128" alt="上下结构深色 128px"><figcaption>128</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_dark.svg" width="96" height="96" alt="上下结构深色 96px"><figcaption>96</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_dark.svg" width="64" height="64" alt="上下结构深色 64px"><figcaption>64</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_dark.svg" width="48" height="48" alt="上下结构深色 48px"><figcaption>48</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_dark.svg" width="32" height="32" alt="上下结构深色 32px"><figcaption>32</figcaption></figure>
+        <figure><img src="svg/adc_icon_stack_dark.svg" width="16" height="16" alt="上下结构深色 16px"><figcaption>16</figcaption></figure>
       </div>
     </div>
   </section>
@@ -296,8 +294,8 @@
   </section>
 
   <div class="note">
-    <b>判断要点：</b>16 px 下三根虚线引导已不可见，只剩曲线、采样点、阶跃三个信息层；32 px 时阶跃仍可辨认，是可用的最小尺寸。
-    若需 16 / 24 px 的正式版本，应另做小尺寸简版（去掉引导线、采样点减到 2 个、线宽加粗）。
+    <b>判断要点：</b>32 px 下曲线走向与阶跃轮廓仍可辨认，是可用的最小尺寸；16 px 时只剩“曲线转台阶”的整体走势。
+    若需 16 / 24 px 的正式版本，应另做小尺寸简版（采样点减到 2 个、阶跃减到 3 级、线宽加粗）。
   </div>
 
 </div>
